@@ -1,0 +1,12 @@
+# Axoli Endar Spire skip (CC0). Leave the ship the way the last escape pod does:
+# StartNewModule("STUNT_00", "", "01c", "", "", "", "", "")  -- engine routine 509.
+# Arguments go on the stack last-first.
+consts ""
+consts ""
+consts ""
+consts ""
+consts ""
+consts "01c"
+consts ""
+consts "STUNT_00"
+action 509 8
