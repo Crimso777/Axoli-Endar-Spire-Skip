@@ -5,11 +5,10 @@ What it does
 Adds one reply to Trask Ulgo's first conversation on the Endar Spire:
     "Watch me. [Skip the Endar Spire]"
 It sits under Trask's line "So hurry up and grab your gear. You need to suit up so we
-can get out of here." Pick it, and you leave the ship the way the last escape pod does:
-the game's own pod movie plays, and you wake up on Taris with Carth. Don't pick it, and
-the Endar Spire plays exactly as normal.
-You keep only what you had. No items, experience or alignment are handed out: skip the
-content, skip its rewards.
+can get out of here." Selecting it leaves the ship by the final escape pod:
+the game's pod movie plays and you arrive on Taris with Carth. If it is not selected,
+the Endar Spire plays as normal.
+No items, experience or alignment are awarded for the skipped content.
 
 Install
 This mod contains no installer. Use your own copy of either:

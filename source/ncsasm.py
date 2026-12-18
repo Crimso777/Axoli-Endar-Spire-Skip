@@ -1,6 +1,6 @@
 """Tiny assembler for KOTOR's compiled script format (NCS), from the public format notes.
 
-Written for the CC0 Endar Spire skip (Thomas, 2026-12-14), so we need no third-party
+Written for the CC0 Axoli Endar Spire Skip, so it needs no third-party
 script compiler. Supports just what a void main() of engine calls needs:
   consts <text>      push a string constant
   consti <int>       push an int constant
